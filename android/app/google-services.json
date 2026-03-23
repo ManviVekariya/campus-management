@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "218387202797",
+    "project_id": "medicinereminder-3c8cb",
+    "storage_bucket": "medicinereminder-3c8cb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:218387202797:android:b32b42270d5582760b02e4",
+        "android_client_info": {
+          "package_name": "com.example.campus_mangement_system"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCA2Mw5D7K9es8HoOBdfx-YMv-us5S166Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:218387202797:android:4251c7dae021e8e10b02e4",
+        "android_client_info": {
+          "package_name": "com.example.medicine_reminder_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCA2Mw5D7K9es8HoOBdfx-YMv-us5S166Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
